@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para ti, mi niña</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Tipografía clásica y romántica -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --rosa: #F4C2D7;
+      --verde: #C7EDE6;
+      --fondo: #FFF9FB;
+      --texto: #4A4A4A;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+      background: var(--fondo);
+      color: var(--texto);
+      text-align: center;
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 800px;
+      margin: auto;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    h1, h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 500;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 20px;
+    }
+
+    p {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      margin: 15px 0;
+    }
+
+    /* Sección con iris de fondo */
+    .iris {
+      position: relative;
+      background-image: url("iris.jpg");
+      background-size: cover;
+      background-position: center;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .iris::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: rgba(244, 194, 215, 0.55);
+      backdrop-filter: blur(6px);
+    }
+
+    .iris-content {
+      position: relative;
+      padding: 80px 20px;
+    }
+
+    /* Botón */
+    button {
+      margin-top: 30px;
+      padding: 15px 35px;
+      font-size: 1.1rem;
+      border: none;
+      border-radius: 30px;
+      background: linear-gradient(135deg, var(--rosa), var(--verde));
+      color: #333;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    button:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+    }
+
+    /* Mensaje final oculto */
+    #respuesta {
+      display: none;
+      font-family: 'Playfair Display', serif;
+      font-size: 1.6rem;
+      margin-top: 40px;
+      color: #444;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+
+<body>
+
+  <section>
+    <h1>Hola, mi niña.</h1>
+    <p>
+      Si estás aquí, es porque quería decirte algo  
+      de una forma distinta.
+    </p>
+  </section>
+
+  <section class="iris">
+    <div class="iris-content">
+      <p>
+        No sé en qué momento pasó,  
+        pero tus ojos se volvieron un lugar seguro.
+      </p>
+      <p>
+        De esos que calman,  
+        que hacen sentir en casa  
+        sin decir nada.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <p>
+      No busco algo perfecto,  
+      solo algo sincero.
+    </p>
+    <p>
+      Y lo único que tengo claro  
+      es que <strong>te quiero</strong>.
+    </p>
+
+    <h2>¿Quieres ser mi novia?</h2>
+
+    <button onclick="mostrarRespuesta()">Sí</button>
+
+    <div id="respuesta">
+      Entonces no tengo nada más que decir  
+      excepto que…  
+      <br><br>
+      <strong>gracias por quedarte 🩷</strong>
+    </div>
+  </section>
+
+  <script>
+    function mostrarRespuesta() {
+      document.getElementById("respuesta").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
